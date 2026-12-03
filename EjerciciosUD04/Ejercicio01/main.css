@@ -1,9 +1,117 @@
-#titulo{
-    font-size: large;
-    font-weight: bold;
+#titulo {
+  font-size: 30px;
+  font-weight: bold;
 }
 
-#p1{
-    font-style: italic;
-    text-align: right;
-}   
+#p1 {
+  font-style: italic;
+  text-align: right;
+}
+
+#p2 {
+  text-transform: uppercase;
+  text-decoration: line-through;
+}
+
+#p3 {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  font-size: 120%;
+}
+
+#p4 {
+  font-weight: bold;
+  text-shadow: -4px 3px 5px green;
+}
+
+#divBuscadores {
+  width: 400px;
+  height: 200px;
+  background-color: rgb(236, 230, 137);
+  display: inline-block;
+  border-radius: 10px;
+}
+#divRedes {
+  width: 400px;
+  height: 200px;
+  background-color: rgb(150, 221, 221);
+  display: inline-block;
+  border-radius: 10px;
+}
+#divNoticias {
+  width: 400px;
+  height: 200px;
+  background-color: rgb(200, 116, 202);
+  display: inline-block;
+  border-radius: 10px;
+}
+
+.buscadores {
+  color: white;
+  display: inline-block;
+}
+.redes {
+  margin: 0px;
+
+  color: white;
+}
+
+#B1 {
+  width: 100px;
+  height: 50px;
+  background-color: red;
+}
+#B2 {
+  width: 100px;
+  height: 50px;
+  background-color: yellow;
+}
+#B3 {
+  width: 100px;
+  height: 50px;
+  background-color: purple;
+}
+
+#R1 {
+  width: 100px;
+  height: 50px;
+  background-color: red;
+}
+#R2 {
+  width: 100px;
+  height: 50px;
+  background-color: yellow;
+}
+#R3 {
+  width: 100px;
+  height: 50px;
+  background-color: purple;
+}
+
+#N1 {
+  width: 100px;
+  height: 50px;
+}
+#N2 {
+  width: 100px;
+  height: 50px;
+}
+#N3 {
+  width: 100px;
+  height: 50px;
+}
+#divPadre {
+  display: flex;
+  align-items: flex-start;
+}
+.noticias {
+  text-decoration: none;
+  color: whitesmoke;
+  display: inline-block;
+}
+
+.noticias:hover {
+  font-weight: bold;
+  color: green;
+}
