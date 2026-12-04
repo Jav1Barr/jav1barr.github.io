@@ -42,7 +42,10 @@
 #divNoticias {
   width: 400px;
   height: 200px;
-  background-color: rgb(200, 116, 202);
+  background-image: url(../../img/logo.png);
+  background-position: right;
+  background-repeat: no-repeat;
+  background-size: 200px;
   display: inline-block;
   border-radius: 10px;
 }
