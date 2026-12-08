@@ -1,0 +1,25 @@
+div {
+  width: 200px;
+  height: 200px;
+  background-image: url(../../img/logo.png);
+  background-size: 50px;
+  border: 2px solid;
+  border-radius: 2px;
+}
+
+#D1 {
+  background-repeat: no-repeat;
+  background-position: center;
+  border-color: red;
+}
+
+#D2 {
+  background-repeat: repeat-x;
+  background-position: bottom;
+  border-color: blue;
+}
+#D3 {
+  background-repeat: repeat-y;
+  background-position: right;
+  border-color: green;
+}
