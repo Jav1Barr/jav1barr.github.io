@@ -1,0 +1,27 @@
+#t2{
+position: relative;
+left: 25%;
+width: 50%;
+}
+
+.td{
+  padding: 10px;
+  text-align: left;
+  vertical-align: middle;
+  border: 1px solid #000000;
+}
+
+.f1, .f2{
+padding: 10px;
+display: inline;
+text-align: left;
+vertical-align: middle;
+
+}
+
+#dPadre{
+    width: 50%;
+    margin: 0 auto;
+}
+#fila1, #fila2{
+}
